@@ -1,0 +1,135 @@
+.mother1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sub-mother {
+  display: flex;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  color: white;
+}
+
+.div2 {
+  margin-right: 10px;
+}
+
+
+.mother2 {
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  
+}
+
+.box2 {
+  width: 100px;
+  height: 100px;
+  background-color: orange;
+  color: white;
+}
+
+.box-center {
+  align-self: center;
+}
+.box-end {
+  align-self: flex-end;
+}
+
+
+.mother3 {
+  display: flex;
+  justify-content: center;
+}
+
+.box3-1 {
+  margin-top: 50px;
+  width: 150px;
+  height: 150px;
+  background-color: yellowgreen;
+  color: white;
+  position: relative;
+}
+
+.box3-2 {
+  width: 50px;
+  height: 50px;
+  background-color: yellow;
+  color: white;
+  position: absolute;
+  left: 50px;
+  top: 50px;
+}
+
+
+
+.mother4 {
+  position: relative;
+ 
+}
+
+.box4-1 {
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  color: white;
+  
+}
+
+.box4-2 {
+  width: 100px;
+  height: 100px;
+  background-color: darkgreen;
+  color: white;
+  position: absolute;
+  left: 50px;
+  top: 50px;
+ 
+}
+
+
+
+
+.mother5 {
+  position: relative;
+
+}
+
+.box5-1 {
+  width: 400px;
+  height: 200px;
+  background-color: navy;
+  color: white;
+  position: absolute;
+  right:0px;
+  bottom:0px;
+
+}
+
+.box5-2 {
+  width: 100px;
+  height: 100px;
+  background-color: blueviolet;
+  color: white;
+  position: absolute;
+  top: 0;
+  right: 0;
+ 
+
+}
+
+.box5-3 {
+  width: 100px;
+  height: 100px;
+  background-color: blueviolet;
+  color: white;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+
+}
